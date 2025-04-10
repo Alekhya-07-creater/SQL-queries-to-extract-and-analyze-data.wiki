@@ -1,0 +1,2 @@
+Welcome to the ### ## # SQL-queries-to-extract-and-analyze-data wiki!
+![The result grid displays a sample of the data from the screen time table that the query is intended to work]("C:\Users\LENOVO\Pictures\Screenshots\Screenshot 2025-04-10 230858.png")
